@@ -2456,11 +2456,17 @@ html[dir="ltr"] .client-reviews .item .icon {
 .packag-item.bestseller .btn:hover {
   background-color: #55aaa6;
 }
+.packages .sub-title {
+  margin-bottom: 35px;
+}
 .packages .titles-parent {
   margin-bottom: 55px;
 }
 
 @media (max-width: 767px) {
+  .packages .sub-title {
+    margin-bottom: 20px;
+  }
   .packages .titles-parent {
     margin-bottom: 30px;
   }
